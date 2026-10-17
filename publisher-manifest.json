@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "6c4c958975266eb21ce02c19",
+  "owner": "jjjpkymfbak",
+  "repo": "page-f67670dbc6eabcae7522004e",
+  "title": "木瓜云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f67670dbc6eabcae7522004e",
+      "a": "木瓜云",
+      "b": "",
+      "entity": "木瓜云",
+      "brand": "木瓜云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "606526005220b99f16a5adc4aa86a1e1f0916afc22ffed239d067883320681a1",
+      "content": {
+        "keyword1": "木瓜云",
+        "keyword2": "",
+        "primary_entity": "木瓜云",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "木瓜云按月或按年使用的网络节点服务。列出基础版、旗舰版、团队版的流量、设备数与权益,并整理常见问题供查阅。",
+          "AI_DESCRIPTION": "木瓜云按月或按年使用的网络节点服务。列出基础版、旗舰版、团队版的流量、设备数与权益,并整理常见问题供查阅。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nhtml{font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;line-height:1.6;color:#2b2f33;background:#e9ecee}\nbody{padding:0 0 64px;background:linear-gradient(180deg,#e9ecee 0%,#dde2e5 100%)}\na{color:#2f7c84;text-decoration:none;border-bottom:1px solid rgba(47,124,132,.25)}\na:hover{border-bottom-color:#2f7c84}\n.wrap{max-width:1180px;margin:0 auto;padding:0 28px}\nheader{padding:56px 0 24px}\n.brand-mark{display:inline-block;letter-spacing:.18em;font-size:12px;color:#5a6a6e;text-transform:uppercase;border:1px solid #c8cfd2;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.4)}\n.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start;padding:32px 0 72px;border-bottom:1px solid #c8cfd2}\n.hero-left{max-width:520px}\nh1{font-size:54px;line-height:1.05;font-weight:700;color:#1f272a;letter-spacing:-.01em;margin-top:22px}\nh1 .accent{color:#2f7c84}\n.hero-left .lede{margin-top:22px;font-size:17px;color:#4a5659}\n.hero-left .meta{margin-top:32px;display:flex;gap:18px;flex-wrap:wrap;color:#5a6a6e;font-size:13px}\n.hero-left .meta span{background:#fff;border:1px solid #c8cfd2;border-radius:10px;padding:6px 12px}\n.anchor-nav{margin-top:40px;display:flex;gap:10px;flex-wrap:wrap}\n.anchor-nav a{border:1px solid #c8cfd2;border-radius:999px;padding:8px 16px;font-size:13px;color:#1f272a;background:#fff}\n.anchor-nav a:hover{background:#2f7c84;color:#fff;border-color:#2f7c84}\n.hero-right{padding-top:60px;color:#4a5659;font-size:15px}\n.hero-right .quote{border-left:3px solid #2f7c84;padding:6px 0 6px 18px;font-style:normal;color:#2f7c84;font-weight:600;font-size:15px}\n.hero-right .quote-body{margin-top:18px;color:#4a5659}\n.hero-right .sign{margin-top:28px;font-size:12px;letter-spacing:.18em;color:#5a6a6e;text-transform:uppercase}\nsection{padding:80px 0;border-bottom:1px solid #c8cfd2}\nsection:last-child{border-bottom:none}\n.eyebrow{font-size:12px;letter-spacing:.22em;color:#2f7c84;text-transform:uppercase;font-weight:600}\nh2{font-size:32px;color:#1f272a;margin-top:14px;max-width:760px;line-height:1.2}\n.section-intro{margin-top:14px;max-width:640px;color:#4a5659;font-size:15px}\n.principles{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}\n.principles article{background:#fff;border-radius:18px;padding:28px;box-shadow:0 12px 32px rgba(35,55,60,.35)}\n.principles h3{font-size:18px;color:#1f272a;margin-bottom:10px}\n.principles p{font-size:14px;color:#4a5659}\n.plans-list{margin-top:42px;display:flex;flex-direction:column;gap:20px}\n.plan-row{background:#fff;border-radius:20px;padding:34px 36px;box-shadow:0 14px 36px rgba(35,55,60,.35);display:grid;grid-template-columns:200px 1fr 220px;gap:36px;align-items:start}\n.plan-row.featured{border:2px solid #2f7c84;position:relative}\n.plan-row.featured::before{content:\"推荐\";position:absolute;top:-12px;left:32px;background:#2f7c84;color:#fff;font-size:12px;letter-spacing:.1em;padding:4px 12px;border-radius:999px}\n.plan-name{font-size:22px;color:#1f272a;font-weight:700}\n.plan-price{margin-top:8px;font-size:14px;color:#4a5659}\n.plan-price strong{display:block;font-size:30px;color:#2f7c84;font-weight:700;margin-top:4px}\n.plan-features{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}\n.plan-features li{font-size:14px;color:#2b2f33;padding-left:18px;position:relative}\n.plan-features li::before{content:\"\";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:#2f7c84}\n.plan-side{border-left:1px solid #dde2e5;padding-left:24px;font-size:13px;color:#5a6a6e;line-height:1.7}\n.plan-side strong{color:#1f272a;display:block;margin-bottom:6px}\n.steps{margin-top:42px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}\n.step{background:#fff;border-radius:16px;padding:24px;box-shadow:0 10px 24px rgba(35,55,60,.3)}\n.step .num{font-size:24px;color:#2f7c84;font-weight:700}\n.step h3{font-size:15px;margin:10px 0 6px;color:#1f272a}\n.step p{font-size:13px;color:#4a5659}\n.faq{margin-top:42px;display:flex;flex-direction:column;gap:18px;counter-reset:faq}\n.faq-item{background:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 10px 24px rgba(35,55,60,.3);counter-increment:faq;display:grid;grid-template-columns:60px 1fr;gap:18px}\n.faq-item .q-num{font-size:32px;color:#2f7c84;font-weight:700;line-height:1}\n.faq-item h3{font-size:16px;color:#1f272a;margin-bottom:8px}\n.faq-item p{font-size:14px;color:#4a5659}\n.note{margin-top:42px;font-size:13px;color:#5a6a6e;background:#fff;border-radius:14px;padding:20px 24px;border-left:3px solid #2f7c84}\nfooter{padding:48px 0 0;text-align:center;color:#5a6a6e;font-size:12px;letter-spacing:.1em}\n@media (max-width:880px){\n.hero{grid-template-columns:1fr;gap:32px;padding-bottom:48px}\n.hero-right{padding-top:0}\nh1{font-size:40px}\n.principles,.steps{grid-template-columns:1fr}\n.plan-row{grid-template-columns:1fr;gap:18px}\n.plan-side{border-left:none;border-top:1px solid #dde2e5;padding-left:0;padding-top:18px}\n.plan-features{grid-template-columns:1fr}\nsection{padding:56px 0}\n}\n</style><header>\n<div class=\"wrap\">\n<span class=\"brand-mark\">木瓜云 / Mugua Network</span>\n</div>\n</header>\n\n<main>\n<div class=\"wrap\">\n\n<section class=\"hero\" id=\"top\">\n<div class=\"hero-left\">\n<h1>木瓜云。<br><span class=\"accent\">节点与套餐的</span><br>一页说明。</h1>\n<p class=\"lede\">木瓜云提供按月或按年使用的网络节点服务。本页列出三档套餐的流量、设备数与权益,并整理常见问题供查阅。</p>\n<div class=\"meta\">\n<span>节点服务</span>\n<span>月付与年付</span>\n<span>支持多设备</span>\n</div>\n<nav class=\"anchor-nav\" aria-label=\"页面内导航\">\n<a href=\"#plans\">套餐</a>\n<a href=\"#flow\">使用流程</a>\n<a href=\"#faq\">常见问题</a>\n</nav>\n</div>\n<aside class=\"hero-right\">\n<p class=\"quote\">\"按用量付费,不绕弯路。\"</p>\n<p class=\"quote-body\">木瓜云把节点线路分成三档,对应不同的流量与设备需求。基础版适合个人轻度使用,旗舰版覆盖流媒体与游戏,团队版面向多人共用与高带宽场景。</p>\n<p class=\"sign\">— 来自木瓜云说明页</p>\n</aside>\n</section>\n\n<section id=\"plans\">\n<p class=\"eyebrow\">套餐</p>\n<h2>三档套餐,按需选择。</h2>\n<p class=\"section-intro\">以下价格为参考价格,以页面展示为准。流量与设备数随套餐递增,旗舰版额外提供优先支持与流媒体解锁。</p>\n\n<div class=\"plans-list\">\n\n<article class=\"plan-row\">\n<div>\n<div class=\"plan-name\">基础版</div>\n<div class=\"plan-price\">参考价<strong>¥15/月</strong>按年付 ¥150/年</div>\n</div>\n<ul class=\"plan-features\">\n<li>每月 100GB 流量</li>\n<li>3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n<div class=\"plan-side\">\n<strong>适合</strong>\n个人浏览、轻量下载、单设备日常使用。\n</div>\n</article>\n\n<article class=\"plan-row featured\">\n<div>\n<div class=\"plan-name\">旗舰版</div>\n<div class=\"plan-price\">参考价<strong>¥35/月</strong>按年付 ¥350/年</div>\n</div>\n<ul class=\"plan-features\">\n<li>每月 300GB 流量</li>\n<li>5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7×24 优先工单支持</li>\n</ul>\n<div class=\"plan-side\">\n<strong>适合</strong>\n影音追剧、游戏加速、多设备家庭或工作室。\n</div>\n</article>\n\n<article class=\"plan-row\">\n<div>\n<div class=\"plan-name\">团队版</div>\n<div class=\"plan-price\">参考价<strong>¥85/月</strong>按年付 ¥850/年</div>\n</div>\n<ul class=\"plan-features\">\n<li>每月 1000GB 流量</li>\n<li>20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n<div class=\"plan-side\">\n<strong>适合</strong>\n小团队共用、高带宽下载与长时间在线。\n</div>\n</article>\n\n</div>\n</section>\n\n<section>\n<p class=\"eyebrow\">说明</p>\n<h2>木瓜云的三条原则。</h2>\n<p class=\"section-intro\">页面中未对官方身份、节点数量、性能、兼容性、退款政策或日志留存作出说明,以下为可观察到的设计取向。</p>\n<div class=\"principles\">\n<article>\n<h3>按用量付费</h3>\n<p>套餐按月或按年计费,流量额度与设备数随套餐递增,未用完不强制续费。</p>\n</article>\n<article>\n<h3>分档线路</h3>\n<p>基础版走普通节点池,旗舰版加入 IPLC 专线,团队版提供 VIP 专属高带宽节点。</p>\n</article>\n<article>\n<h3>分档支持</h3>\n<p>旗舰版提供 7×24 优先工单,团队版配备专属客户经理,基础版为标准支持。</p>\n</article>\n</div>\n</section>\n\n<section id=\"flow\">\n<p class=\"eyebrow\">使用流程</p>\n<h2>从订阅到连接,四步完成。</h2>\n<p class=\"section-intro\">以下为通用流程示意,具体客户端与下载地址以木瓜云提供的渠道为准。</p>\n<div class=\"steps\">\n<div class=\"step\">\n<div class=\"num\">01</div>\n<h3>选择套餐</h3>\n<p>在套餐区选择月付或年付,确认流量与设备数。</p>\n</div>\n<div class=\"step\">\n<div class=\"num\">02</div>\n<h3>获取订阅</h3>\n<p>付款后获取订阅链接或节点信息,妥善保存。</p>\n</div>\n<div class=\"step\">\n<div class=\"num\">03</div>\n<h3>导入客户端</h3>\n<p>在支持的客户端中粘贴订阅,等待节点同步。</p>\n</div>\n<div class=\"step\">\n<div class=\"num\">04</div>\n<h3>选择节点</h3>\n<p>按需选择节点线路,旗舰版与团队版可使用更高优先级节点。</p>\n</div>\n</div>\n<p class=\"note\">注:本页未列出木瓜云的客户端名称与下载地址,请以官方提供的渠道为准,避免使用来路不明的安装包。</p>\n</section>\n\n<section id=\"faq\">\n<p class=\"eyebrow\">常见问题</p>\n<h2>查阅频率较高的几个问题。</h2>\n<p class=\"section-intro\">以下问答基于套餐表内容整理,具体规则以购买时页面的说明为准。</p>\n\n<div class=\"faq\">\n\n<div class=\"faq-item\">\n<div class=\"q-num\">01</div>\n<div>\n<h3>三档套餐的核心区别是什么?</h3>\n<p>区别在每月流量、设备同时在线数、节点线路等级与支持响应。基础版覆盖轻度使用,旗舰版加入 IPLC 专线与优先工单,团队版提供 VIP 节点与专属客户经理。</p>\n</div>\n</div>\n\n<div class=\"faq-item\">\n<div class=\"q-num\">02</div>\n<div>\n<h3>月付和年付可以切换吗?</h3>\n<p>套餐名称一致时,通常可以在续费时切换计费周期。年付总价为月付的十倍左右,适合长期使用者选择。</p>\n</div>\n</div>\n\n<div class=\"faq-item\">\n<div class=\"q-num\">03</div>\n<div>\n<h3>设备同时在线数怎么算?</h3>\n<p>以同时维持连接的设备台数计算。例如旗舰版支持 5 台设备同时在线,超过后新设备接入会替换最早接入的一台。</p>\n</div>\n</div>\n\n<div class=\"faq-item\">\n<div class=\"q-num\">04</div>\n<div>\n<h3>流量用完会怎样?</h3>\n<p>页面未说明超额后的具体处理方式,常见做法是限速或暂停服务至下个计费周期,以购买页说明为准。</p>\n</div>\n</div>\n\n<div class=\"faq-item\">\n<div class=\"q-num\">05</div>\n<div>\n<h3>支持哪些客户端?</h3>\n<p>本页未列出木瓜云的客户端名称与下载地址,请通过木瓜云提供的渠道获取对应客户端与导入说明。</p>\n</div>\n</div>\n\n<div class=\"faq-item\">\n<div class=\"q-num\">06</div>\n<div>\n<h3>团队版可以多人合付吗?</h3>\n<p>团队版支持 20 台设备同时在线,适合小团队共用。是否支持多人合付由购买时的条款决定,本页未对此作出说明。</p>\n</div>\n</div>\n\n</div>\n</section>\n\n</div>\n</main>\n\n<footer>\n<div class=\"wrap\">木瓜云 · 节点与套餐说明</div>\n</footer>",
+          "hash": "7a4f55c7ff3f2bd8d1a789a6bdc14f5ad06afb769681a604280fbb25280c97db",
+          "seo": {
+            "title": "木瓜云 - 节点与套餐说明",
+            "keywords": "木瓜云,网络节点,套餐说明,常见问题",
+            "description": "木瓜云按月或按年使用的网络节点服务。列出基础版、旗舰版、团队版的流量、设备数与权益,并整理常见问题供查阅。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "3806",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "7 石板灰配青色",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "v7nk8p.cn",
+    "host": "p-447fe1ae3a.v7nk8p.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "948d11aa86fc85c3bf64b4031c5c54a2b228f07e04a56a7cf4891b3edfc47d4d",
+    "sitemap.xml": "d82c4f64a4fbedb2e9b975b38bfc9d5323d4ca8a76e9e30f536995a1de67f487",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3b1ed24a9a00f8c2fe9e15c990e0915f6cba97ddb1a0ad48b828869545f4e749",
+    "robots.txt": "73de8725f23881fed2b5040e1160ec976ab1b32a2a1e168a157459c0dfb85ec1",
+    "12abfe87dbd4a5ce90cb8e5f65baa44b.txt": "44348c6a2baaffe551f54d5158d0bcb2ac7f77849889ac65caada340654c588f"
+  },
+  "revision": "69311be4ded9ea4295d9f234f4b721b00d7d181e657cf92ff93dea399ed84870"
+}
